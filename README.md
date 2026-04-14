@@ -1,4 +1,4 @@
-# ticket-automation-pipeline-demo
+# ticket-automation-pipeline
 
 Portfolio-style mini system that simulates a real ticket scraping + automation pipeline (similar to resale/ecommerce ingestion workflows).
 
